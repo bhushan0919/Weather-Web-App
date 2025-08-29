@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Weather App</title>
+</head>
+<body>
+  <main class="card">
+    <!-- Search Section -->
+    <section class="search">
+      <label for="city-input" class="visually-hidden">Enter city name</label>
+      <input 
+        id="city-input" 
+        type="text" 
+        placeholder="Enter city name" 
+        spellcheck="false" 
+        aria-label="City name" 
+      />
+      <button id="search-btn" aria-label="Search city">
+        <img src="images/search.png" alt="Search icon" />
+      </button>
+    </section>
+
+    <!-- Error Message -->
+    <div class="error" role="alert" aria-live="polite" hidden>
+      <p>Invalid City Name</p>
+    </div>
+
+    <!-- Weather Info -->
+    <section class="weather" hidden>
+      <img src="images/rain.png" alt="Weather Icon" class="weather-icon" />
+      <h1 class="temp">22°C</h1>
+      <h2 class="city">New York</h2>
+
+      <div class="details">
+        <div class="col">
+          <img src="images/humidity.png" alt="Humidity Icon" />
+          <div>
+            <p class="humidity">50%</p>
+            <p>Humidity</p>
+          </div>
+        </div>
+        <div class="col">
+          <img src="images/wind.png" alt="Wind Icon" />
+          <div>
+            <p class="wind">15 km/h</p>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <footer>
+  <p>© 2025 Password Generator | Made with ❤️ by Bhushan Gavhane</p>
+</footer>
+
+</body>
+</html>
